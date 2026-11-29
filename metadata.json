@@ -1,0 +1,6 @@
+{
+  "name": "DFIMS - Digital Fleet Inspection & Maintenance Monitoring System",
+  "description": "Masters thesis research prototype for fleet predictive maintenance, RUL estimation, anomaly detection, and MILP maintenance scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
